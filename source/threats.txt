@@ -1,0 +1,174 @@
+# Attributes describe common play patterns, not guaranteed builds or enemy positions.
+Aatrox ad dash brawl heal dive
+Ahri ap soft dash pick burst
+Akali ap burst dash dive stealth
+Akshan ad soft dash attack stealth
+Alistar front engage dash peel lock
+Ambessa ad dash dive brawl heal
+Amumu ap front engage dash lock
+Anivia ap soft static peel scale
+Annie ap soft static burst lock
+Aphelios ad attack soft static scale
+Ashe ad attack soft static pick kite
+AurelionSol ap scale channel dash soft
+Aurora ap soft dash burst kite
+Azir ap soft dash scale poke
+Bard ap soft pick peel
+Belveth ad attack dash scale brawl channel
+Blitzcrank front pick lock
+Brand ap soft static burst poke
+Braum front peel lock dash
+Briar ad attack heal dive dash brawl
+Caitlyn ad soft dash attack poke
+Camille ad attack dash dive lock
+Cassiopeia ap soft static scale kite peel
+Chogath ap front static lock scale
+Corki ad attack soft dash poke
+Darius ad static brawl heal
+Diana ap dive dash burst engage
+Draven ad attack soft static
+DrMundo front heal static scale brawl
+Ekko ap dash burst dive
+Elise ap dash pick burst dive
+Evelynn ap stealth soft burst dive
+Ezreal ad attack soft poke kite
+Fiddlesticks ap channel heal static engage lock
+Fiora ad attack dash brawl heal
+Fizz ap dive dash burst
+Galio ap front dash peel lock engage
+Gangplank ad static scale poke burst
+Garen ad static brawl
+Gnar ad dash attack kite engage
+Gragas ap dash engage peel burst
+Graves ad dash attack brawl
+Gwen ap dash brawl attack heal scale
+Hecarim ad dash engage dive heal
+Heimerdinger ap soft static poke peel
+Hwei ap soft static poke burst
+Illaoi ad static brawl heal
+Irelia ad attack dash dive brawl heal
+Ivern ap soft peel
+Janna ap soft static peel channel
+JarvanIV ad dash dive engage front
+Jax ad attack dash dive brawl scale
+Jayce ad dash poke burst
+Jhin ad attack soft static pick channel
+Jinx ad attack soft static scale
+Kaisa ad attack soft dash scale
+Kalista ad attack soft dash kite
+Karma ap soft poke peel kite
+Karthus ap soft static scale channel
+Kassadin ap scale burst dive
+Katarina ap soft burst dive channel
+Kayle ap attack soft static scale
+Kayn ad dash dive heal
+Kennen ap soft burst engage
+Khazix ad soft burst dive dash stealth
+Kindred ad soft attack dash kite scale
+Kled ad attack dash dive engage
+KogMaw attack soft static scale poke
+KSante front dash peel lock brawl
+Leblanc ap soft dash burst
+LeeSin ad dash dive burst
+Leona front dash engage lock
+Lillia ap kite heal scale
+Lissandra ap engage lock peel burst
+Locke ap burst dash dive
+Lucian ad dash soft attack
+Lulu ap static soft peel
+Lux ap soft static poke pick burst
+Malphite ap front engage dash lock
+Malzahar ap soft static channel lock
+Maokai ap front engage lock dash peel
+MasterYi ad attack dive scale heal
+Mel ap soft static poke burst
+Milio soft static peel heal
+MissFortune ad attack soft static channel
+MonkeyKing ad dash dive engage brawl stealth
+Mordekaiser ap static brawl heal
+Morgana ap soft static pick peel
+Naafiri ad burst dash dive
+Nami ap soft static heal peel
+Nasus ad static scale heal brawl
+Nautilus front engage pick dash lock
+Neeko ap soft static engage lock
+Nidalee ap soft poke dash heal
+Nilah ad attack dash dive heal scale
+Nocturne ad attack dash dive
+Nunu ap front engage channel heal
+Olaf ad attack brawl heal dive
+Orianna ap soft static scale burst
+Ornn front dash engage lock scale
+Pantheon ad burst dash lock dive
+Poppy front dash peel lock
+Pyke ad soft pick dash stealth channel
+Qiyana ad burst dash dive stealth
+Quinn ad soft attack dash kite
+Rakan dash engage peel lock
+Rammus front engage lock dash
+RekSai ad dash dive burst
+Rell front dash engage lock
+Renata ap soft static peel
+Renekton ad dash brawl heal dive lock
+Rengar ad attack burst dive dash stealth
+Riven ad dash dive brawl burst
+Rumble ap brawl poke
+Ryze ap static scale lock
+Samira ad attack dash dive channel heal
+Sejuani front dash engage lock
+Senna ad attack soft static heal poke scale
+Seraphine ap soft static poke heal peel
+Sett ad static front brawl engage
+Shaco ad stealth burst pick
+Shen front dash peel lock channel
+Shyvana dash dive scale brawl
+Singed ap front brawl engage
+Sion ad front static engage channel scale
+Sivir ad attack soft static scale
+Skarner front dash engage lock
+Smolder ad attack soft scale poke
+Sona ap soft static heal scale peel
+Soraka ap soft static heal
+Swain ap static brawl heal
+Sylas ap dash burst brawl heal
+Syndra ap soft static burst pick
+TahmKench front dash peel heal
+Taliyah ap soft static poke peel
+Talon ad dash burst dive stealth
+Taric front static peel heal
+Teemo ap attack soft static poke stealth
+Thresh front pick peel lock
+Tristana ad soft attack dash scale
+Trundle ad attack static brawl heal
+Tryndamere ad attack dash dive heal scale
+TwistedFate ap soft static pick lock
+Twitch ad attack soft stealth scale
+Udyr front brawl static
+Urgot ad front dash brawl
+Varus ad soft attack static poke pick
+Vayne ad attack dash soft kite scale stealth
+Veigar ap soft static scale burst peel
+Velkoz ap soft static channel poke burst
+Vex ap soft burst peel dash
+Vi ad dash dive engage lock
+Viego ad attack dive dash heal
+Viktor ap soft static scale poke
+Vladimir ap static heal scale burst
+Volibear front dive brawl heal dash
+Warwick attack dive brawl heal dash channel
+Xayah ad attack soft static peel
+Xerath ap soft static channel poke
+XinZhao ad attack dash dive brawl heal
+Yasuo ad attack dash dive scale
+Yone ad attack dash dive burst scale
+Yorick ad static brawl
+Yunara ad soft attack scale dash
+Yuumi ap soft heal peel
+Zaahen ad brawl heal dash dive
+Zac ap front dash engage heal lock channel
+Zed ad burst dive soft
+Zeri ad soft attack dash kite scale
+Ziggs ap soft poke scale
+Zilean ap soft static peel
+Zoe ap soft pick poke burst
+Zyra ap soft static poke peel

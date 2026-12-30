@@ -1,0 +1,61 @@
+name: Publish portable Windows release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Build and run offline checks
+        shell: pwsh
+        run: |
+          .\source\Build.ps1
+          .\source\Build.ps1 -Tests
+          .\source\Checks.exe
+          if ($LASTEXITCODE -ne 0) { throw 'Offline checks failed.' }
+
+      - name: Package the app and guide
+        shell: pwsh
+        run: |
+          $exe = (Resolve-Path '.\source\League Draft.exe').Path
+          $version = [Reflection.AssemblyName]::GetAssemblyName($exe).Version.ToString(3)
+          if ($env:GITHUB_REF_NAME -cne "v$version") { throw 'Tag must match the app version.' }
+          $zip = 'League-Draft-Portable.zip'
+          Compress-Archive -LiteralPath $exe, '.\Start here.txt' -DestinationPath $zip
+          Expand-Archive -LiteralPath $zip -DestinationPath verify
+          $contents = (Get-ChildItem verify -Force | Sort-Object Name).Name
+          if (($contents -join '|') -cne 'League Draft.exe|Start here.txt') { throw 'Unexpected package contents.' }
+          if ((Get-FileHash $exe).Hash -ne (Get-FileHash '.\verify\League Draft.exe').Hash) { throw 'App checksum mismatch.' }
+          $hash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          @"
+          **Windows portable download** · [League-Draft-Portable.zip](https://github.com/$env:GITHUB_REPOSITORY/releases/download/$env:GITHUB_REF_NAME/$zip)
+
+          Extract the ZIP and open **League Draft.exe**. Sign in through the League client and leave **Live** and **Auto** selected. To try a draft offline, choose **Manual → Sample draft**.
+
+          - Compare picks for all five roles and pin a favorite for each position.
+          - Filter by your own mastery and champion difficulty while keeping the original ranks.
+          - Switch Riot accounts through League. Optional saved profiles stay on your PC.
+
+          Requires .NET Framework 4.8. The app is unsigned. The local League Client API is unsupported and may change.
+
+          ZIP SHA-256 · $hash
+          "@ | Set-Content -LiteralPath notes.md -Encoding utf8NoBOM
+
+      - name: Publish the verified ZIP
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create $env:GITHUB_REF_NAME --verify-tag --title "League Draft $env:GITHUB_REF_NAME" --notes-file notes.md League-Draft-Portable.zip

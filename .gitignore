@@ -1,0 +1,17 @@
+/work/
+*.zip
+*.exe
+*.pdb
+*.user
+*.suo
+*.log
+.vs/
+bin/
+obj/
+.env
+.env.*
+lockfile
+# Ignore local preview renders, keeping only the sample and bundled sprites.
+*.png
+!/Sample draft.png
+!/source/champion[0-5].png

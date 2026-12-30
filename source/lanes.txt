@@ -1,0 +1,160 @@
+# Champion, positions in rough order of use (T J M A S), matchup profile | specific targets | risks | how to play this pick
+Aatrox T bruiser|Sion DrMundo Nasus|Irelia Fiora|Punish last hits with the edge of Q
+Ahri M pick|Xerath AurelionSol Hwei|Lissandra Galio|Hold Charm for a dash or a channel
+Akali MT assassin|Viktor Yone Kayle|Galio Vex|Use shroud to break up return trades
+Akshan MT bully|Kassadin Kayle AurelionSol|Irelia Yasuo|Pressure early levels with double autos
+Alistar S guard|Leona Rell Samira|Morgana Janna|Headbutt the follow-up away from your carry
+Ambessa T diver|Kayle Jayce Gangplank|Poppy Renekton|Use a short dash after each cast to trade
+Amumu JS engage|Samira Nilah|Morgana Janna|Chain a second stun after the first engage
+Anivia M control|Ryze Cassiopeia Swain|Xerath Kassadin|Wall off short-range carries in the wave
+Annie MS burst|Yasuo Katarina MasterYi|Xerath Velkoz|Keep a stun ready for the first dive
+Aphelios A hyper|Samira Vayne|Caitlyn Draven|Use Gravitum to set up allied crowd control
+Ashe AS utility|Kalista Vayne Zeri|Blitzcrank Nocturne|Slow short-range carries between attacks
+AurelionSol M scale|Malzahar Veigar|Fizz Zed|Stack on waves and save flight for safety
+Aurora MT ranged|Darius Garen Sett|Irelia Ahri|Trade on the move and hop out of melee
+Azir M control|Swain Yone Ryze|Xerath Leblanc|Zone with soldiers and push divers away
+Bard S catch|Jhin MissFortune|Blitzcrank Pyke|Look for a stun through a minion
+Blitzcrank S catch|Sona Soraka Janna|Alistar Braum|Pull a fragile target out of formation
+Brand SJM burn|Braum Alistar TahmKench|Xerath Pyke|Spread burns when the enemy duo groups
+Braum S guard|Lucian MissFortune Nautilus|Zyra Sona|Block projectiles and stack stuns on divers
+Briar JT diver|Kayle|Jax Poppy|Save the scream to end a risky chase
+Caitlyn A siege|Vayne Kaisa Nilah|Sivir Varus|Place traps under allied roots and stuns
+Camille T diver|Garen Sion Kayle|Jax Poppy|Trade behind your shield and reset with E
+Cassiopeia MT battle|Sylas Irelia Yasuo|Xerath Syndra|Ground dashes and punish extended trades
+Chogath TM tank|Malphite Jax|Fiora Vayne|Silence melee combos and heal off the wave
+Corki AM siege|Smolder Jinx|Draven Tristana|Poke from outside all-in range
+Darius TJ juggernaut|Nasus Sion Garen|Quinn Vayne|Freeze the wave and force a long trade
+Diana JM diver|Xerath Lux Velkoz|Galio Cassiopeia|Use your shield to trade after landing Q
+Draven A bully|Smolder Jinx Ezreal|Caitlyn Ashe|Use spinning axes to punish weak early lanes
+DrMundo TJ tank|Malphite Kennen|Gwen Aatrox|Farm with cleavers until you can sustain trades
+Ekko JM assassin|Syndra Xerath Viktor|Galio Lissandra|Burst under your shield and rewind out
+Elise JS catch|Sona Senna|Morgana Braum|Threaten Cocoon from outside the wave
+Ezreal A safe|Blitzcrank Pyke Nautilus|Sivir Draven|Keep Arcane Shift for the first hook
+Fiora T shred|Ornn Sion Chogath Mordekaiser|Malphite Quinn|Parry telegraphed CC and reach the vitals
+Fizz M assassin|Xerath Lux Syndra|Galio Lissandra|Dodge the key spell before diving in
+Galio MS guard|Akali Katarina Fizz Diana|Tristana Akshan|Taunt magic divers as they close in
+Gangplank T poke|Mordekaiser Malzahar|Irelia Akshan|Threaten barrels while saving oranges for CC
+Garen T juggernaut|Jax Riven Nasus|Vayne Quinn Darius|Silence a combo and sustain between trades
+Gnar T ranged|Darius Sett Garen|Irelia Yasuo|Kite with slows before committing in Mega
+Gragas TJM control|Jax Tryndamere Riven|Olaf Mordekaiser|Interrupt the approach with Body Slam
+Graves JT ranged|Darius Garen|Malphite Poppy|Use range and armor to deny a long fight
+Gwen TJ shred|DrMundo Sion Chogath Ornn|Tryndamere Jax|Cut through high health with repeated snips
+Heimerdinger MTAS control|Darius Garen Sylas|Xerath Syndra|Make melee champions trade inside your turrets
+Hwei MSA poke|Malzahar Anivia|Fizz Yasuo|Use wave control and hold fear for dives
+Illaoi T juggernaut|Renekton Shen Sett|Mordekaiser Vayne|Fight beside tentacles after landing E
+Irelia TM diver|Jayce Yorick Gnar Viktor|Jax Warwick|Use low minions to dodge and close gaps
+Janna S guard|Rell Leona Alistar Zac|Blitzcrank Senna|Interrupt incoming dashes with a tornado
+JarvanIV JT diver|Jayce Kennen|Poppy Jax|Force an immobile ranged pick into melee
+Jax TJ duelist|Camille Irelia Tryndamere Volibear|Malphite Gragas|Dodge basic attacks before returning the stun
+Jayce TM poke|Garen Kennen Kayle|Irelia Malphite|Poke at range and knock back the all-in
+Jhin A utility|Jinx KogMaw|Sion DrMundo|Root targets tagged by your support
+Jinx A hyper|Smolder Sivir|Draven Nocturne|Use rockets for range and traps for follow-up
+Kaisa A follow|Ezreal Sivir|Caitlyn Ashe|Follow allied lockdown to isolate a carry
+Kalista A bully|Smolder Ezreal|Ashe Nasus Poppy|Hop through short trades and stack Rend
+Karma SM poke|Braum Taric|Blitzcrank Nautilus|Shield the trade and poke around the wave
+Karthus JA burn|Nilah Samira|Soraka Kindred|Punish isolated last hits with Q
+Kassadin M scale|Karthus Veigar Anivia|Tristana Akshan Pantheon|Absorb magic poke and scale toward level six
+Katarina M assassin|Veigar Xerath|Galio Lissandra Pantheon|Wait for interrupts before channeling
+Kayle TM scale|Garen Singed|Irelia Tryndamere|Farm safely until your range comes online
+Kennen T ranged|Darius Garen Jax|Malphite Irelia|Harass with marks and keep a stun ready
+Kindred JA hyper|Karthus Zed|Gragas LeeSin|Save your ultimate for the lethal follow-up
+Kled T bruiser|Aatrox DrMundo|Fiora Jax|Pull healing fighters back into the trade
+KogMaw A hyper|Sion Ornn TahmKench|Draven Blitzcrank|Shred high health from behind your frontline
+KSante T tank|Riven Jayce|Fiora Gwen|Peel the first dive before isolating a target
+Leblanc M assassin|AurelionSol Xerath Azir|Galio Vex|Use the return dash to avoid retaliation
+LeeSin JT diver|Kayle|Poppy Cassiopeia|Take short trades and kick away pursuit
+Leona S engage|Sona Senna Yuumi|Morgana Janna|Lock a carry down through the minion wave
+Lillia JT ranged|Mordekaiser Darius|Camille Irelia|Use movement speed to stay outside melee
+Lissandra M control|Zed Katarina Fizz Leblanc|Xerath Velkoz|Hold your root and ultimate for a dive
+Locke M assassin|Xerath AurelionSol|Galio Lissandra|Build marks before committing to a dash
+Lucian AM bully|Kassadin Smolder Vayne|Braum Caitlyn|Use allied buffs to power short trades
+Lulu S guard|MasterYi Rengar Samira|Blitzcrank Zyra|Polymorph the diver and shield your carry
+Lux SMA poke|Sona Brand|Fizz Yasuo|Poke through the wave and save Q for pursuit
+Malphite T tank|Tryndamere Quinn Jax Jayce Vayne|Sylas Mordekaiser|Stack armor and slow enemy attack speed
+Malzahar M control|Katarina Leblanc Akali|Gangplank Xerath|Silence a combo and suppress the carry
+Maokai SJT engage|Kalista Lucian|Olaf Morgana|Follow mobile targets with a targeted root
+Mel MS poke|Lux Blitzcrank Zoe|Fizz Katarina|Reflect a high-impact incoming projectile
+Milio S enchant|Leona Rell Ashe|Blitzcrank Pyke|Extend carry range and cleanse incoming CC
+MissFortune A siege|Vayne Twitch|Braum Yasuo|Bounce Q through the wave and follow allied CC
+MonkeyKing TJ diver|Jayce Gnar Quinn|Malphite Mordekaiser|Trade with armor stacks and disengage with clone
+Mordekaiser TJ juggernaut|Illaoi Yorick Malphite|Fiora Vayne|Isolate a target from summons or backup
+Morgana SJM guard|Blitzcrank Nautilus Leona Thresh|Sona Xerath|Save Black Shield for the first catch
+Naafiri MJ assassin|Xerath Velkoz|Poppy Vex|Use the pack to pressure exposed mages
+Nami S enchant|Braum Taric|Blitzcrank Pyke|Buff short trades and bubble slowed targets
+Nasus T juggernaut|Kayle Vayne Tryndamere|Darius Olaf|Wither attack-reliant carries and stack Q
+Nautilus S engage|Ezreal Zeri Yuumi|Morgana Alistar|Use targeted lockdown on a mobile carry
+Neeko SM control|Samira Katarina|Xerath Velkoz|Root through the wave and counter-engage
+Nilah A follow|Draven Lucian Tristana|Caitlyn Xayah|Dodge attacks during a short-range all-in
+Nocturne JM diver|TwistedFate Xerath|Lissandra|Block a key spell and follow a roam
+Nunu JM engage|Karthus|Anivia|Push and snowball into a side lane
+Olaf TJ bruiser|Mordekaiser Malphite Nasus|Tryndamere Fiora|Run through crowd control and sustain in melee
+Orianna M control|Annie Ryze|Fizz Xerath|Zone last hits with the ball and shield trades
+Ornn T tank|Malphite Jayce|Fiora Gwen|Absorb pressure and set up a knockup
+Pantheon STMJ burst|Yasuo Yone Katarina Kayle|Gragas Malphite|Stun the first dash and block return damage
+Poppy TJS guard|Riven Camille LeeSin Rakan|Darius Olaf|Block dashes and threaten a wall stun
+Pyke S catch|Sona Soraka Xerath|Morgana Alistar|Threaten a hook and roam after a shove
+Qiyana MJ assassin|Xerath Velkoz|Vex Lissandra|Burst from cover and stun against terrain
+Quinn T ranged|Renekton Darius Garen|Malphite Irelia|Vault away from melee trades and deny last hits
+Rakan S engage|Sona Xerath|Poppy Janna|Dash in for a knockup and return to an ally
+RekSai JT bruiser|Rengar|Poppy|Interrupt a melee approach with Unburrow
+Rell S engage|Sona Seraphine|Janna Poppy|Break shields before committing to the engage
+Renata S guard|MasterYi Samira Draven|Xerath Zyra|Turn clustered attackers against each other
+Renekton TM bruiser|Riven Yasuo Yone Irelia|Quinn Illaoi|Trade with fury and leave before retaliation
+Rengar JT assassin|Teemo Kayle|Poppy Warwick|Use brush to choose short burst trades
+Riven T bruiser|Gwen Kayle|Renekton Poppy|Stun during short trades and shield the exit
+Rumble TM burn|Malphite Shen|Irelia Jayce|Burn slow opponents along their retreat path
+Ryze MT battle|Vladimir Swain|Xerath Anivia|Root an approaching fighter and kite with spells
+Samira A follow|MissFortune Ezreal|Alistar Janna Nautilus|Follow a knockup and block projectiles
+Sejuani JT tank|Jayce|Trundle Gwen|Use your resistances for short stun trades
+Senna SA utility|Braum Janna|Nautilus Blitzcrank|Trade at range while healing your partner
+Seraphine SAM enchant|Braum TahmKench|Blitzcrank Pyke|Chain slows and roots into a team shield
+Sett T juggernaut|Irelia Sion Shen|Vayne Gnar|Turn incoming damage into a shield and true damage
+Shaco JS catch|Leona Rell|Zyra|Trap the path of an incoming engage
+Shen TS guard|Camille Tryndamere|Mordekaiser Darius|Block attacks in your zone and cover an ally
+Singed T tank|Jax Tryndamere|Kayle Teemo|Ground the chase and fling a diver back
+Sion TJ tank|Malphite Gnar|Gwen Fiora Darius|Absorb poke and control waves with charged Q
+Sivir A safe|Blitzcrank Morgana Caitlyn|Draven Twitch|Spell shield a catch and clear waves safely
+Smolder A scale|Sivir Ezreal|Draven Lucian|Farm stacks from range and save flight for escape
+Sona S enchant|Janna Braum|Blitzcrank Pyke|Sustain through trades and scale in groups
+Soraka S enchant|Karthus Brand|Blitzcrank Pyke|Outheal poke and silence channeling enemies
+Swain SAMT battle|Samira Nilah Alistar|Xerath Vayne|Drain opponents who have to stay close
+Sylas MTJ battle|Malphite Alistar Swain Amumu|Cassiopeia Taliyah|Steal a decisive ultimate for the skirmish
+Syndra M burst|AurelionSol Heimerdinger Ryze|Fizz Yasuo|Threaten a sphere stun when they farm
+TahmKench TS guard|Jhin Zed|Gwen Vayne|Absorb the first hit and rescue a focused ally
+Taliyah MJ control|Yasuo Irelia Kalista|Zed Katarina|Cover dash routes with Unraveled Earth
+Talon MJ assassin|Xerath Kassadin|Lissandra Pantheon|Push the wave and flank through terrain
+Taric S guard|Leona Samira Nautilus|Zyra Xerath|Counter a committed dive with delayed protection
+Teemo T ranged|Tryndamere Vayne Quinn|Malphite Rumble|Blind the first attack in an extended trade
+Thresh S catch|Tristana Rell Samira|Morgana Zyra|Flay the engage or lantern an ally out
+Tristana AM bully|Kassadin Smolder Jinx|Poppy Draven|Stack your bomb and jump out after the trade
+Trundle TJ shred|Malphite Sejuani Rammus Sion|Vayne Quinn|Steal frontline resistances before a long fight
+Tryndamere T duelist|Kayle Gwen|Malphite Jax Nasus|Force an extended duel with your ultimate
+TwistedFate M pick|Akali Twitch Shaco|Fizz Nocturne|Hold gold card for a gank or roam
+Twitch A hyper|Sivir Jhin|Draven Caitlyn|Open from camouflage after key cooldowns
+Udyr JT juggernaut|Sion|Vayne Anivia|Trade with a shield and sustained area damage
+Urgot T bruiser|Garen Riven|Vayne Mordekaiser|Flip a diver and circle for shotgun procs
+Varus A siege|Vayne Nilah|Sivir Yasuo|Pressure from range and root a committed dive
+Vayne AT shred|DrMundo Sion Ornn Garen|Caitlyn Ashe Malphite|Kite high health targets with Silver Bolts
+Veigar MA scale|Kassadin AurelionSol|Katarina Fizz|Zone approaches with the cage while stacking
+Velkoz MS poke|Swain Galio|Fizz Zed|Poke from angles and save knockup for dives
+Vex M burst|Yasuo Leblanc Irelia|Xerath Lux|Use fear to punish the first dash
+Viktor M control|Swain Ryze|Irelia Kassadin|Harass from range and zone with Gravity Field
+Vladimir MT scale|Malphite Annie|Anivia Malzahar|Sustain short trades and pool the all-in
+Volibear TJ bruiser|Irelia Camille|Jax Quinn|Stun inside your shield and threaten a second bite
+Warwick JT bruiser|Irelia Riven|Teemo Quinn|Turn low-health melee duels with healing
+Xayah A safe|Samira Nilah Kaisa|Caitlyn Varus|Dodge a dive and root through returning feathers
+Xerath MS poke|Lux Velkoz Zyra|Fizz Zed|Punish short range with charged poke
+XinZhao JT bruiser|Jayce|Jax Poppy|Trade with a knockup and block distant damage
+Yasuo MAT duelist|Lux MissFortune Syndra|Renekton Pantheon|Wind Wall a key projectile and close through minions
+Yone MT diver|AurelionSol Kassadin|Renekton Pantheon|Use short spirit trades before a full all-in
+Yorick T juggernaut|Heimerdinger Jayce|Irelia Mordekaiser|Trap the target and pressure with ghouls
+Yunara A hyper|Sivir Vayne|Draven Nautilus|Use attack speed to maintain sustained damage
+Yuumi S enchant|Braum Janna|Leona Nautilus|Protect a scaling carry through repeated trades
+Zaahen TJ bruiser|Sion Malphite|Jax Vayne|Stack your passive in a long melee exchange
+Zac JTS engage|Xerath Jhin|Poppy Janna|Engage from fog and sustain through blobs
+Zed MJ assassin|Xerath Velkoz|Lissandra Malphite|Shadow past a key spell and burst the backline
+Zeri A hyper|Sion Ornn|Vi Ashe|Kite sustained fights and escape over terrain
+Ziggs AM siege|Aphelios Heimerdinger|Fizz Nocturne|Push from distance and pressure the turret
+Zilean SM guard|Zed Karthus|Blitzcrank Pyke|Speed up a carry and deny a burst kill
+Zoe M pick|Viktor Xerath|Yasuo Morgana|Look for sleep angles through terrain
+Zyra SJ poke|Braum Taric Thresh|Xerath Velkoz|Zone the lane with plants and root the engage

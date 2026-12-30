@@ -1,0 +1,32 @@
+LEAGUE DRAFT 2.1  |  Windows
+
+1. Extract the ZIP and open League Draft.exe. It needs .NET Framework 4.8.
+2. Sign in through the League of Legends desktop client on this computer.
+3. Check your Riot ID at the top right. Click it to see your mastery sync.
+4. Leave Live and Auto selected. Draft recommendations appear as enemies lock in.
+
+You can start either app first. League Draft reads the local player on this PC.
+Switch Riot accounts through the Riot client. League Draft follows the new login.
+Do not enter a password or API key in League Draft. It never asks for one.
+
+Your defaults are Garen for Top, Master Yi for Jungle, Lux for Mid and Support,
+and Ashe for ADC. Click the portrait next to the title to change a favorite.
+Click a team portrait to adjust an estimated position. The mastery switches
+filter red, yellow and green rows without changing the original rankings.
+
+Optional saved accounts
+Use Remember account to save your Riot ID and mastery to this Windows account.
+Use saved selects that copy for Manual or Mastery. Follow League returns to
+the signed-in player. Live always uses the current League login. Forget removes
+the saved copy. Anyone using your Windows session can see remembered accounts.
+
+Settings and optional saved copies stay under %LOCALAPPDATA%\League Draft.
+This ZIP contains the application and this guide. No player data is included.
+If automatic sync is unavailable, use Manual. The local League Client API is
+unsupported and may change. Estimates use bundled champion data (16.24.1)
+and matchup rules. They are not live win rates.
+
+League Draft is not endorsed by Riot Games and does not reflect the views or
+opinions of Riot Games or anyone officially involved in producing or managing
+Riot Games properties. Riot Games and all associated properties are trademarks
+or registered trademarks of Riot Games, Inc

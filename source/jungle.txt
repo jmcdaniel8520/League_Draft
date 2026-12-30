@@ -1,0 +1,61 @@
+# key | weighted enemy traits | favorable kit interactions | unfavorable interactions | plan | risk
+Amumu|engage:3 brawl:3 attack:2 dive:3 ad:1 kite:-2 poke:-2|Samira Katarina MasterYi Nilah|Olaf Trundle|Stun divers when they group up|Long-range poke can force you out before you engage.
+Belveth|scale:3 static:2 brawl:2 front:2 lock:-3 burst:-2|Karthus Sion|Jax Rammus Poppy|Take extended fights and stack true damage|Save your damage reduction for their burst.
+Brand|front:4 brawl:3 static:2 engage:1 burst:-2 dive:-3|Chogath DrMundo Sion|Zed Fizz|Spread burns through a bulky frontline|You need space to land a second spell rotation.
+Briar|static:3 soft:2 poke:2 lock:-2 peel:-3|Karthus Jhin|Rammus Jax Teemo|Chase immobile carries with Blood Frenzy|Keep your scream available to cancel a bad chase.
+Darius|brawl:3 front:3 static:2 kite:-3 peel:-2 poke:-2|Sion Udyr|Vayne Lillia|Stack bleed on champions who stay close|Ranged slows can keep you outside pull range.
+Diana|soft:3 static:2 poke:2 peel:-2 lock:-1|Xerath Lux|Poppy Janna|Dive a clustered backline with Moonfall|Wait for a key disengage spell before committing.
+DrMundo|ap:3 pick:3 front:1 scale:-1 attack:-2|Blitzcrank Lux|Vayne Gwen KogMaw|Absorb a catch with your passive|Sustained percent-health damage can outpace your healing.
+Ekko|soft:3 burst:2 poke:2 static:1 lock:-3|Karthus Velkoz|Malzahar Poppy|Burst a carry and rewind out of danger|Hard crowd control can stop your rewind.
+Elise|scale:3 static:3 soft:2 dive:1 front:-2 peel:-1|Karthus Kayle MasterYi|Ivern Morgana|Punish slow starts with Cocoon and dives|Get early value before the teams group.
+Evelynn|soft:3 static:2 front:2 peel:-2 lock:-2|Jhin Xerath|RekSai Rengar|Flank from camouflage and shred magic resist|Protect your first clears before camouflage comes online.
+Fiddlesticks|dive:3 brawl:3 static:2 engage:2 poke:-1 lock:-2|MasterYi Katarina Samira|LeeSin Janna|Fear grouped enemies from out of vision|An interrupt or an early ward can ruin your entry.
+Gragas|dive:3 dash:2 engage:3 channel:2 poke:-1|Katarina Samira XinZhao|Morgana Olaf|Split an engage and knock divers away|A misplaced barrel can save their carry.
+Graves|ad:3 brawl:2 attack:2 static:1 ap:-2 lock:-2|Kindred LeeSin|Rammus Taliyah|Stack armor while kiting physical threats|Magic burst ignores your bonus armor.
+Gwen|front:4 brawl:3 static:2 scale:1 kite:-2 burst:-2|Sion DrMundo Chogath|Jax Tryndamere|Cut through high health with repeated snips|Save the mist for threats outside melee range.
+Hecarim|poke:3 soft:2 static:2 channel:2 peel:-3 lock:-2|Jhin Xerath|Poppy Janna|Flank ranged carries and fear them inward|Disengage can waste your charge.
+Ivern|burst:3 dive:3 engage:2 brawl:1 poke:-2|Rengar Zed Nocturne|Olaf|Shield the dive target and counter with roots|You need a teammate who can supply the damage.
+JarvanIV|static:4 poke:2 soft:1 dash:-2 peel:-1|Ashe Varus Karthus|Ezreal Poppy|Trap immobile targets inside Cataclysm|Track Flash and save the terrain drop for allies.
+Jax|attack:4 dive:2 brawl:2 scale:1 poke:-2 ap:-1|MasterYi Belveth XinZhao Warwick|Malphite Gragas|Dodge basic attacks, then stun in melee|Spell damage still gets through Counter Strike.
+Karthus|static:3 brawl:3 soft:1 scale:1 dive:-1|Illaoi Darius|Kindred Soraka|Punish slow targets with repeated Q hits|Global damage is less reliable into saves and shields.
+Kayn|front:3 brawl:3 engage:2 static:1 kite:-1 lock:-2|Sion Chogath|Poppy|Take Rhaast for sustained frontline fights|Red form takes time and needs melee interactions.
+Khazix|soft:3 poke:2 scale:2 peel:-3 lock:-2 front:-1|Karthus Nidalee|Ivern Naafiri|Hunt isolated carries on rotations|Grouped targets remove your isolation bonus.
+Kindred|burst:3 dive:2 front:2 static:1 engage:-1 lock:-2|Karthus Zed Evelynn|Gragas LeeSin Poppy|Deny lethal burst with Lamb’s Respite|Displacement can push you outside your ultimate.
+LeeSin|dive:3 scale:2 channel:2 stealth:1 brawl:-1 lock:-1|Katarina MasterYi Samira|Poppy|Kick a diver away from your carries|Decide whether to peel or flank before using your dash.
+Lillia|brawl:4 front:3 static:2 engage:1 lock:-3 burst:-2|Darius Mordekaiser Udyr|Vi JarvanIV|Kite melee threats and burn high health|Point-and-click lockdown can stop your movement.
+Maokai|dash:3 soft:1 dive:2 stealth:1 poke:1 brawl:-2|Leblanc Yasuo Akali|Olaf Trundle|Follow a mobile target with a targeted root|Avoid following a dash too far away from your team.
+MasterYi|scale:2 front:3 static:2 lock:-4 peel:-3 burst:-1|Mordekaiser Sejuani|Rammus Jax|Use true damage to clean up long fights|Go in after hard crowd control has been spent.
+MonkeyKing|ad:3 attack:2 dive:2 engage:2 ap:-2|XinZhao Yasuo|Lillia|Stack armor and disrupt fights with Cyclone|Magic-heavy teams reduce the value of your armor.
+Mordekaiser|front:3 static:2 brawl:2 heal:1 kite:-3 poke:-2|Illaoi Ivern Yorick|Vayne Fiora|Isolate the frontline from its backline|Choose a target you can beat inside the realm.
+Morgana|pick:4 lock:3 engage:3 static:1 attack:-2|Blitzcrank Leona Nautilus|Olaf|Block a key catch with Black Shield|Magic damage can break the shield before the next stun.
+Naafiri|soft:3 static:2 poke:2 peel:-2 lock:-2|Jhin Velkoz|Poppy Rammus|Run down exposed ranged targets with the pack|Wait until their escape or peel is on cooldown.
+Nidalee|scale:3 static:3 soft:2 poke:1 front:-3 dive:-2 lock:-2|Karthus Kayle Xerath|Vi Nocturne|Pressure scaling picks and spear slow targets|A missed spear leaves you without a safe way into melee.
+Nocturne|poke:4 static:2 soft:2 pick:1 peel:-2 brawl:-1|TwistedFate Karthus Xerath|Jax Rammus|Cut vision and dive a distant carry|Time your spell shield for the first disabling spell.
+Nunu|scale:3 static:2 engage:1 lock:-2 kite:-1|Karthus Kayle|Anivia Trundle|Snowball into lanes before scaling picks come online|Terrain and quick interrupts can stop your approach.
+Olaf|lock:4 pick:3 front:2 brawl:2 kite:-3 poke:-2|Amumu Sejuani Rammus|Kindred Vayne|Run through crowd control with Ragnarok|You must keep hitting targets to extend your ultimate.
+Pantheon|scale:3 burst:2 dash:2 soft:1 front:-2 peel:-2|MasterYi Katarina|Poppy|Stun a priority carry and block frontal damage|Damage from behind bypasses your protection.
+Poppy|dash:4 dive:2 engage:1 poke:-2 static:-1|LeeSin Zac Riven Irelia JarvanIV Kalista Belveth|Olaf Ezreal|Stop nearby dashes with Steadfast Presence|Blinks and unstoppable moves bypass your W.
+Qiyana|soft:3 poke:2 static:1 front:-2 lock:-2|Lux Jhin|Poppy|Set up a wall stun around jungle entrances|Open lanes give you fewer angles for your ultimate.
+Rammus|attack:4 ad:3 dive:1 ap:-3 poke:-1|MasterYi Yasuo Tryndamere Belveth Briar Jinx|Vayne Trundle Gwen|Stack armor and taunt auto-attackers|True damage and resistance theft can punish your armor stack.
+RekSai|stealth:4 dash:2 scale:2 dive:1 peel:-2|Evelynn Shaco Khazix Twitch|Poppy|Track movement with Tremor Sense and intercept|Stationary targets do not trigger Tremor Sense.
+Rengar|soft:3 stealth:3 poke:2 peel:-3 front:-1|Evelynn Twitch|Poppy Lulu|Reveal prey and burst from the flank|Save empowered W when a stun is likely.
+Rumble|front:3 static:2 brawl:3 dash:-2|Sion Illaoi|Kindred|Burn slow frontliners in narrow paths|Mobile targets can leave the Equalizer quickly.
+Sejuani|dive:3 engage:2 burst:2 channel:2 poke:-2|Katarina Samira|Trundle Olaf|Freeze the first diver to commit|Melee allies help you stack Permafrost faster.
+Shaco|scale:3 dive:2 engage:2 front:-2|Karthus Evelynn|RekSai|Invade early and trap likely entry paths|Boxes need setup time before an enemy arrives.
+Shyvana|front:2 brawl:3 static:2 kite:-2 lock:-1|Sion|Trundle|Take close fights and pressure neutral objectives|Avoid chasing ranged threats without dragon form.
+Sion|static:3 attack:1 poke:2 ad:1 dash:-2|Jhin Varus|Gwen Vayne Trundle|Charge straight into a low-mobility backline|Side steps and dashes can leave you far from your team.
+Skarner|dive:3 engage:3 brawl:2 static:1 poke:-1|Samira Katarina|Olaf Trundle|Drag divers back into your team|Your engage is much easier to read in open space.
+Sylas|engage:3 ap:2 burst:1 kite:-2|Malphite Amumu Swain Fiddlesticks Alistar|Udyr|Steal a powerful teamfight ultimate|Check which ultimates are worth stealing before committing.
+Taliyah|dash:4 dive:2 engage:1 stealth:-1 burst:-2|Kalista Yasuo Irelia LeeSin Belveth|Zed Katarina|Place Unraveled Earth across dash paths|Blinks can cross the stones without triggering a stun.
+Talon|soft:3 poke:2 scale:2 front:-2 peel:-2|Xerath Karthus|Poppy|Approach vulnerable carries over jungle walls|Plan an exit over a different wall.
+Trundle|front:4 brawl:2 static:1 ad:1 kite:-3|Rammus Sejuani Malphite Leona Sion|Vayne Lillia|Steal frontline resists with Subjugate|Ranged slows make it difficult to stay in melee.
+Udyr|brawl:3 front:2 static:2 kite:-3 poke:-2|Sion|Anivia|Stay on slow targets with repeated stuns|Choose between an empowered chase and sustained damage.
+Vi|dash:3 kite:3 soft:2 channel:2 peel:-2 front:-1|Zeri Ezreal Leblanc Samira|Morgana Olaf|Lock onto a mobile carry with your ultimate|Check that your team can follow your dive.
+Viego|soft:2 brawl:3 engage:1 scale:1 peel:-2 lock:-2|Karthus|Rammus|Play for the first takedown and chain resets|You need the first kill before you can reset.
+Volibear|static:3 brawl:2 dive:2 kite:-2|Nasus Kayle|Vayne|Disable the tower to punish slow laners|Wait for backup before committing to a dive.
+Warwick|brawl:3 heal:2 scale:2 dive:2 kite:-3 poke:-2|MasterYi Briar|Janna|Sustain through duels and fear nearby divers|A nearby enemy can interrupt your suppression.
+XinZhao|poke:4 attack:2 soft:1 brawl:-1 peel:-2|Jhin Xerath|Jax Rammus|Block distant damage with Crescent Guard|Enemies inside the circle can still damage you.
+Zaahen|brawl:3 front:2 dive:1 static:1 kite:-2 burst:-1|Sion|Vayne|Stack your passive through an extended melee fight|Burst or disengage can deny time to stack.
+Zac|poke:3 static:3 soft:1 peel:-2 lock:-2|Xerath Varus|Poppy Janna Thresh|Jump over walls onto immobile carries|Charge from fog so your landing is harder to dodge.
+Zed|soft:3 poke:2 static:1 front:-3 peel:-2|Velkoz Xerath|Lulu Kindred|Use shadows to reach an exposed carry|Track defensive cooldowns before using Death Mark.
+Zyra|engage:3 dive:3 brawl:2 static:1 poke:-2|Briar XinZhao|Xerath|Root divers and cover their entry with plants|A long-range backline can outrange your setup.

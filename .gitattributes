@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.cer binary
+# These resources are embedded verbatim in the executable.
+/source/*.txt -text whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab
+/source/*.xaml -text
