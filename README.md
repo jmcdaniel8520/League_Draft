@@ -2,7 +2,7 @@
 
 A small Windows companion for League of Legends champ select. Keep it on a second monitor to see which champions fit the draft and how familiar you are with each pick.
 
-**[Download the portable Windows ZIP](https://github.com/jmcdaniel8520/League_Draft/releases/latest/download/League-Draft-Portable.zip)** · [Release notes](https://github.com/jmcdaniel8520/League_Draft/releases/latest) · [Full guide and scoring rules](source/README.md)
+**[Download the portable Windows ZIP (v2.1.0)](https://github.com/jmcdaniel8520/League_Draft/raw/2e96fc108b2bc81a5efdfc04f589e13e952d5ae7/League-Draft-Portable.zip)** · [All releases](https://github.com/jmcdaniel8520/League_Draft/releases) · [Full guide and scoring rules](source/README.md)
 
 ## Get started
 
